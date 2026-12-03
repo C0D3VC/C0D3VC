@@ -1,4 +1,7 @@
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&background=E051D200&width=435&lines=%F0%9F%97%A3%EF%B8%8F+Hi!+Welcome+to+my+GitHub+;I'm+a+Software+Engineer+%F0%9F%92%BB;Always+at+your+service;Programming+is+my+forever+hobby!+)](https://git.io/typing-svg)
+
 # Hi, I'm Victor Ademola 👋
+ 
 ### Software Engineer
 [![GitHub](https://img.shields.io/badge/GitHub-C0D3VC-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/C0D3VC)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-ademola-b66943240)
